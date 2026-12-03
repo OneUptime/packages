@@ -1,0 +1,140 @@
+Package: oneuptime-infrastructure-agent
+Architecture: arm64
+Version: 14.2.0
+Priority: optional
+Maintainer: OneUptime Infrastructure Team <infra@oneuptime.com>
+Installed-Size: 8512
+Depends: bash, coreutils, systemd
+Filename: pool/main/o/oneuptime-infrastructure-agent/oneuptime-infrastructure-agent_14.2.0_arm64.deb
+Size: 3486202
+SHA256: 78b5458c02725b8c1ed58dd0c89be9382f52532d75eb8ecde2868654c8b96499
+SHA512: 5013ab061fc1ba335a5b360ebcd1413b763edd5d9302138a0af24deb95b5545463c50820935f401e2cca474676bf46cd581fbfca0101a295f04195cfde1aa702
+Homepage: https://oneuptime.com/
+Description: OneUptime Infrastructure Agent is a lightweight agent that collects system metrics and sends them to the OneUptime platform.
+
+Package: oneuptime-infrastructure-agent
+Architecture: arm64
+Version: 14.3.0
+Priority: optional
+Maintainer: OneUptime Infrastructure Team <infra@oneuptime.com>
+Installed-Size: 8512
+Depends: bash, coreutils, systemd
+Filename: pool/main/o/oneuptime-infrastructure-agent/oneuptime-infrastructure-agent_14.3.0_arm64.deb
+Size: 3486198
+SHA256: 331892e84fe9c8a12abc56cd7ee7b2a1996162254fdeb06fc85222dadc2f3b9a
+SHA512: fbd6d3c8577901578c3a2a9eb8b7973ce06043bb513140e8dabcba6a615089df3fbe1c0cc3eea14145fc397555e30dbc1e2de3b50f1a12a03cca8590d2b2ebee
+Homepage: https://oneuptime.com/
+Description: OneUptime Infrastructure Agent is a lightweight agent that collects system metrics and sends them to the OneUptime platform.
+
+Package: oneuptime-infrastructure-agent
+Architecture: arm64
+Version: 15.0.0
+Priority: optional
+Maintainer: OneUptime Infrastructure Team <infra@oneuptime.com>
+Installed-Size: 8512
+Depends: bash, coreutils, systemd
+Filename: pool/main/o/oneuptime-infrastructure-agent/oneuptime-infrastructure-agent_15.0.0_arm64.deb
+Size: 3486206
+SHA256: c6f27db8b656b399c321af16a83c3ed2625751b4c6af3f6f34ff8a1bd8c620b2
+SHA512: fdc69e521a81205743a1077767cb8a1c9d7e337d536ced538435f78cfe3213cacee06b83755e82933975aa2560a6abfbe8f03e711b27fc653c666d2efcc4f304
+Homepage: https://oneuptime.com/
+Description: OneUptime Infrastructure Agent is a lightweight agent that collects system metrics and sends them to the OneUptime platform.
+
+Package: oneuptime-infrastructure-agent
+Architecture: arm64
+Version: 16.0.0
+Priority: optional
+Maintainer: OneUptime Infrastructure Team <infra@oneuptime.com>
+Installed-Size: 8512
+Depends: bash, coreutils, systemd
+Filename: pool/main/o/oneuptime-infrastructure-agent/oneuptime-infrastructure-agent_16.0.0_arm64.deb
+Size: 3486206
+SHA256: 451ad400012798b30091784ebc25b76bcc344933acc04c3f8f19afb19d806abd
+SHA512: c4a9ce5cd07b915da38706512a3423665db15846bd5ead8c8e9c21d43ae38cc40371aab4eb144f3a9674421d38357ad5d6abcd78224aff2d19cf5f49e50ad521
+Homepage: https://oneuptime.com/
+Description: OneUptime Infrastructure Agent is a lightweight agent that collects system metrics and sends them to the OneUptime platform.
+
+Package: oneuptime-infrastructure-agent
+Architecture: arm64
+Version: 17.0.0
+Priority: optional
+Maintainer: OneUptime Infrastructure Team <infra@oneuptime.com>
+Installed-Size: 8512
+Depends: bash, coreutils, systemd
+Filename: pool/main/o/oneuptime-infrastructure-agent/oneuptime-infrastructure-agent_17.0.0_arm64.deb
+Size: 3486208
+SHA256: 7f2d0f16ac4215d6e2b8a596a33cc9978ec2704eee2b802e111464dfa30953d6
+SHA512: e5edd888ddd27ad615e6dd263c858496a9256f175b718ab8af6a6ec5c58f1bf71b4412289769e75ab173d2c4c224ba6edd3cf94090064a68637f7138920cdda3
+Homepage: https://oneuptime.com/
+Description: OneUptime Infrastructure Agent is a lightweight agent that collects system metrics and sends them to the OneUptime platform.
+
+Package: oneuptime-infrastructure-agent
+Architecture: arm64
+Version: 17.3.0
+Priority: optional
+Maintainer: OneUptime Infrastructure Team <infra@oneuptime.com>
+Installed-Size: 8512
+Depends: bash, coreutils, systemd
+Filename: pool/main/o/oneuptime-infrastructure-agent/oneuptime-infrastructure-agent_17.3.0_arm64.deb
+Size: 3486214
+SHA256: b98cecf5cfbf1973c4db358f0d9f8aa7e0968aa28e53fcf3a421f0004fe3b84a
+SHA512: ea651088b38ec74e1bfaa3b04aaa8da2b87009be230af704d6e9ee20a1847ed1eb16b3c13bc5fa5c1cd9a3e217b186e676f1115c822a4339bb8bce0a7a4b27b0
+Homepage: https://oneuptime.com/
+Description: OneUptime Infrastructure Agent is a lightweight agent that collects system metrics and sends them to the OneUptime platform.
+
+Package: oneuptime-infrastructure-agent
+Architecture: arm64
+Version: 18.0.0
+Priority: optional
+Maintainer: OneUptime Infrastructure Team <infra@oneuptime.com>
+Installed-Size: 8512
+Depends: bash, coreutils, systemd
+Filename: pool/main/o/oneuptime-infrastructure-agent/oneuptime-infrastructure-agent_18.0.0_arm64.deb
+Size: 3486210
+SHA256: a46b2ef6c91bbee18779ab790445b048c7f3e639ebd117e70b3c75126117cc2d
+SHA512: 95de2a9c7d0a042a1fa04f9a7b7e35357914b8ea5de0ee6a5082373b005c920cf97ea1f84b73781496901ef164cf770dd1fd3aa4cc2f38263771c9428995a521
+Homepage: https://oneuptime.com/
+Description: OneUptime Infrastructure Agent is a lightweight agent that collects system metrics and sends them to the OneUptime platform.
+
+Package: oneuptime-infrastructure-agent
+Architecture: arm64
+Version: 18.1.0
+Priority: optional
+Maintainer: OneUptime Infrastructure Team <infra@oneuptime.com>
+Installed-Size: 9024
+Depends: bash, coreutils, systemd
+Filename: pool/main/o/oneuptime-infrastructure-agent/oneuptime-infrastructure-agent_18.1.0_arm64.deb
+Size: 3741378
+SHA256: d790f34ce73ba6716e182996a55e21d25256975752fe19da0bbe206df5edab94
+SHA512: 73d24394423f013417be435e6b0c586f3c2349992a0b44292393d30014f87a314480585bc63e62bb7cc55c01eae3c7f25c5f226f7bc8a5b63a2ccaa70306d3fe
+Homepage: https://oneuptime.com/
+Description: OneUptime Infrastructure Agent is a lightweight agent that collects system metrics and sends them to the OneUptime platform.
+
+Package: oneuptime-infrastructure-agent
+Architecture: arm64
+Version: 18.2.0
+Priority: optional
+Maintainer: OneUptime Infrastructure Team <infra@oneuptime.com>
+Installed-Size: 9024
+Depends: bash, coreutils, systemd
+Filename: pool/main/o/oneuptime-infrastructure-agent/oneuptime-infrastructure-agent_18.2.0_arm64.deb
+Size: 3741380
+SHA256: f10532cfc213ac0e2749e191c6ae5572772b0e174017584ec49d1868824ae88f
+SHA512: 2f48fb88e479f1c45d623e8c6b753dcec7e17c9a1a5e28d2e1947babb5864faf7d8e40d65ee2fed2933a131de9f4e143e4ee79b52158fa13a011716eed596d9d
+Homepage: https://oneuptime.com/
+Description: OneUptime Infrastructure Agent is a lightweight agent that collects system metrics and sends them to the OneUptime platform.
+
+Package: oneuptime-infrastructure-agent
+Architecture: arm64
+Version: 18.2.1
+Priority: optional
+Maintainer: OneUptime Infrastructure Team <infra@oneuptime.com>
+Installed-Size: 9024
+Depends: bash, coreutils, systemd
+Filename: pool/main/o/oneuptime-infrastructure-agent/oneuptime-infrastructure-agent_18.2.1_arm64.deb
+Size: 3741382
+SHA256: 28ccd3aa94febf4403280f993007d64455a9e868c0ddf74d4f4b8b870f3d4d25
+SHA512: 003dd4509fcb9f7a436a7019109601dfef12ad694cb47c4f9738993327afd7fffd1720a9ee0ba7912545ecce57cf65d24cd9f1743f812c128d578d11ab75e90d
+Homepage: https://oneuptime.com/
+Description: OneUptime Infrastructure Agent is a lightweight agent that collects system metrics and sends them to the OneUptime platform.
+
