@@ -1,0 +1,14 @@
+Acquire-By-Hash: yes
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Fri, 11 Dec 2026 23:30:00 +0000
+Description: OneUptime packages
+Label: OneUptime
+Origin: OneUptime
+Suite: stable
+SHA256:
+ 9b984907d148d50cf06c8829545c1a2d84b55f5375e4070753f42a0d6092e734             7110 main/binary-amd64/Packages
+ 12e844bffe33e92c9bed2f284f65a6e698b96636b1f45a13b7704095200cc5ff             1665 main/binary-amd64/Packages.gz
+ 36f6ca69c2c6ea3b19f94413b358b5a4b398cb152672202639900e714e8a9dff             7110 main/binary-arm64/Packages
+ 3909734edef09c61b88609cd2ff335ed4b02af30e623f6b037e2954380c00727             1667 main/binary-arm64/Packages.gz
