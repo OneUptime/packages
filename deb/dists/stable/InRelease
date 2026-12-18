@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Acquire-By-Hash: yes
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Fri, 18 Dec 2026 12:57:37 +0000
+Description: OneUptime packages
+Label: OneUptime
+Origin: OneUptime
+Suite: stable
+SHA256:
+ b95e8021bc943d2b9e04c6970bd1480701d2223d53fe5193490a5e3ee4033fe2             7110 main/binary-amd64/Packages
+ 440cc92db28d43243d213a476c86ab51af3dfb2746d9ad36d810ff843286e315             1632 main/binary-amd64/Packages.gz
+ 04d16b8f0db1722305b53916a04aa86854f56fb6d6c8532501fc894329380457             7110 main/binary-arm64/Packages
+ da9bb0b20c61a9cfa2721e9610e2c56024ad8e538a2a04518b5cbf949b885e2d             1635 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQJGBAEBCAAwFiEEg/LB3fWKBSRkxKFynYfklKwBZpcFAmslLcESHGtleUBvbmV1
+cHRpbWUuY29tAAoJEJ2H5JSsAWaX4nQQAMbVPI07nB9IybMoLrsaPMrBKp1+U9Bp
+ZXrwnLbWHYOIZPb607EaOaWb6JIlRcA3qOO3w7jXwXMVzlpUENP0D4new8koiyGj
+6H1/qsBax4iNiVkxL3xtWWdRM9Ge+vb/paWGXTo8fCWiwk+9KZ2vofVFf9xkaUPX
+JyaelPQla0cXAg3YnrtEby66trhPaZGdL/SVcuDxwXWo79UAkcpMXPz8TQqvu0Wc
+ryTvUE1kz6k8g23cnnJi0OyONBsFtLG3B8c5RckvHAvHPM0UxKtJHE8QukaeeJb6
+YDexx+1zeHYAR6EMf4WbDlTPkHbaqFT3MDfiM7dYbGThn+J2arnjqiZPAG0rxqC0
+AsagN8bDSvDeYThNYg2i07y5v0kspRIFVtoTM2+lVyg3qtHNUxmvO78PR/wg6CGD
+GeA6t+UYNbFp887z95GB9t395nET00kQneOEKw6JkfMTy7ljXNXDp1q7cFdIgKkk
+3/3Pm50bwCKO7v4S0XYQ5Wq1DbO09plPMgxykCDenHnTPtRdIRTzHR+qaTVxzntm
+DKfxnh9BRyEB7rYnJQp/kWLZRplkEcjEqrnBQLGmtnJd59L3SOQBACgmjLDT/ci1
+jgEr8U5pfLMquKDR9pZ9INN+y8P8AEy0wDxSpR2zpDa1v05hxcWgwdJDeEFEkyjJ
+u9ZIzoDEmL2T
+=sCI1
+-----END PGP SIGNATURE-----
